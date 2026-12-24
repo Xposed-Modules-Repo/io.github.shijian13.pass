@@ -1,5 +1,9 @@
 # Honor InstallerBypass
 
+**📦 Main repository (source code): [shijian13/Honor-InstallerBypass](https://github.com/shijian13/Honor-InstallerBypass)**
+
+> This is the **Xposed Modules Repo** mirror for distribution. Full source code lives in the main repository above.
+
 **English** | [简体中文](README.zh-CN.md)
 
 LSPosed module (Modern libxposed API 102) that bypasses all security checks in the Honor system package installer and auto-clicks the install button.
