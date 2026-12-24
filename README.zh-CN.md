@@ -1,5 +1,9 @@
 # Honor InstallerBypass
 
+**📦 主仓库（源码）：[shijian13/Honor-InstallerBypass](https://github.com/shijian13/Honor-InstallerBypass)**
+
+> 本仓库是 **Xposed Modules Repo** 分发镜像，完整源码在上述主仓库。
+
 [English](README.md) | **简体中文**
 
 LSPosed 模块（Modern libxposed API 102），用于跳过荣耀系统安装程序的全部安全检测并自动点击安装。
